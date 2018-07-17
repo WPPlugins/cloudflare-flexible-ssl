@@ -5,18 +5,18 @@ License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl.html
 Tags: CloudFlare, SSL, Flexible SSL, Universal SSL, redirect loop, HTTPS, HTTP_X_FORWARDED_PROTO
 Requires at least: 3.2.0
-Tested up to: 4.3
-Stable tag: 1.2.1
+Tested up to: 5.0
+Stable tag: 1.2.2
 
 Fix For CloudFlare Flexible SSL Redirect Loop For WordPress.
 
 == Description ==
 
+[Click For Full Implementation Guide](http://icwp.io/6z).
+
 Using CloudFlare's Flexible SSL on WordPress isn't as simple as just turning it on.
 
-This plugin forms an **integral part** to enabling Flexible SSL on WordPress and will prevent infinite redirect loops when loading WordPress sites under CloudFlare's Flexible SSL system.
-
-[Click here to learn more](http://www.icontrolwp.com/2014/10/enabling-cloudflares-universal-flexible-ssl-wordpress-without-infinite-redirect-loops/).
+This plugin forms an **integral part** to enabling Flexible SSL on WordPress and prevents infinite redirect loops when loading WordPress sites under CloudFlare's Flexible SSL system.
 
 == Frequently Asked Questions ==
 
@@ -45,6 +45,10 @@ n/a
 For full installation instructions, please review the following article: [Installation Instructions](http://www.icontrolwp.com/2014/10/enabling-cloudflares-universal-flexible-ssl-wordpress-without-infinite-redirect-loops/).
 
 == Changelog ==
+
+= 1.2.2 =
+
+UPDATED:	Supported WordPress Version to v4.5
 
 = 1.2.1 =
 
