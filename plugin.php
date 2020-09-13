@@ -34,7 +34,7 @@ class ICWP_Cloudflare_Flexible_SSL {
 	public function run() {
 		if ( !$this->isSsl() && $this->isSslToNonSslProxy() ) {
 			$_SERVER[ 'HTTPS' ] = 'on';
-			add_action( 'shutdown', array( $this, 'maintainPluginLoadPosition' ) );
+			add_action( 'shutdown', [ $this, 'maintainPluginLoadPosition' ] );
 		}
 		if ( version_compare( PHP_VERSION, '5.4.0', '>=' ) ) {
 			include_once( dirname( __FILE__ ).'/shieldprom.php' );
@@ -54,7 +54,7 @@ class ICWP_Cloudflare_Flexible_SSL {
 	private function isSslToNonSslProxy() {
 		$bIsProxy = false;
 
-		$aServerKeys = array( 'HTTP_CF_VISITOR', 'HTTP_X_FORWARDED_PROTO' );
+		$aServerKeys = [ 'HTTP_CF_VISITOR', 'HTTP_X_FORWARDED_PROTO' ];
 		foreach ( $aServerKeys as $sKey ) {
 			if ( isset( $_SERVER[ $sKey ] ) && ( strpos( $_SERVER[ $sKey ], 'https' ) !== false ) ) {
 				$bIsProxy = true;
@@ -100,7 +100,7 @@ class ICWP_Cloudflare_Flexible_SSL {
 	private function setActivePluginLoadPosition( $sPluginFile, $nDesiredPosition = 0 ) {
 
 		$aActive = $this->setArrayValueToPosition( get_option( 'active_plugins' ), $sPluginFile, $nDesiredPosition );
-		update_option( 'active_plugins', $aActive );
+		update_option( 'active_plugins', array_unique( $aActive ) );
 
 		if ( is_multisite() ) {
 			$aActive = $this->setArrayValueToPosition( get_option( 'active_sitewide_plugins' ), $sPluginFile, $nDesiredPosition );
