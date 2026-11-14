@@ -1,4 +1,4 @@
-=== Plugin Name ===
+=== Flexible SSL for CloudFlare ===
 Contributors: onedollarplugin, paultgoodchild
 Donate link: https://icwp.io/cloudflaresslpluginauthor
 License: GPLv3
@@ -6,11 +6,11 @@ License URI: http://www.gnu.org/licenses/gpl.html
 Tags: CloudFlare, SSL, Flexible SSL, Universal SSL, redirect loop, HTTPS, HTTP_X_FORWARDED_PROTO
 Requires at least: 3.2.0
 Requires PHP: 5.2
-Recommended PHP: 7.0
-Tested up to: 5.4
-Stable tag: 1.3.0
+Recommended PHP: 7.4
+Tested up to: 7.2
+Stable tag: 1.3.1
 
-Fix For CloudFlare Flexible SSL Redirect Loop For WordPress.
+Fix For Redirect Loops on WordPress with CloudFlare's Flexible/Universal SSL.
 
 == Description ==
 
@@ -51,6 +51,10 @@ n/a
 == Installation ==
 
 For full installation instructions, please review the following article: [Installation Instructions](https://icwp.io/6z).
+
+= 1.3.1
+
+UPDATED:	Adjusting plugin naming for Trademark woes.
 
 = 1.3.0 =
 

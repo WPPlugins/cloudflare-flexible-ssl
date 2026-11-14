@@ -1,16 +1,16 @@
 <?php
 /*
- * Plugin Name: Cloudflare Flexible SSL
+ * Plugin Name: Flexible SSL for CloudFlare
  * Plugin URI: https://icwp.io/cloudflaresslpluginauthor
  * Description: Fix For CloudFlare Flexible SSL Redirect Loop For WordPress
- * Version: 1.3.0
+ * Version: 1.3.1
  * Text Domain: cloudflare-flexible-ssl
  * Author: One Dollar Plugin
  * Author URI: https://icwp.io/cloudflaresslpluginauthor
  */
 
 /**
- * Copyright (c) 2019 One Dollar Plugin <emails@onedollarplugin.com>
+ * Copyright (c) 2020 One Dollar Plugin <support@shieldsecurity.io>
  * All rights reserved.
  * "CloudFlare Flexible SSL" plugin is distributed under the GNU General Public License, Version 2,
  * June 1991. Copyright (C) 1989, 1991 Free Software Foundation, Inc., 51 Franklin

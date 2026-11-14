@@ -11,11 +11,11 @@ add_action( 'init', function () {
 		if ( empty( $nCurrentTime ) ) {
 			update_user_meta( $nCurrentId, $sMetaKey, 'Y' );
 		}
-		else if ( isset( $_GET[ 'flag' ] ) && $_GET[ 'flag' ] == $sMetaKey ) {
+		elseif ( isset( $_GET[ 'flag' ] ) && $_GET[ 'flag' ] == $sMetaKey ) {
 			// set flag that the dialogue has been acknowledged closed
 			update_user_meta( $nCurrentId, $sMetaKey, time() );
 		}
-		else if ( $nCurrentTime === 'Y' ) { // we can successfully set meta but haven't closed dialogue
+		elseif ( $nCurrentTime === 'Y' ) { // we can successfully set meta but haven't closed dialogue
 			add_action( 'admin_notices', 'odp_shield_promo_notice' );
 			add_action( 'network_admin_notices', 'odp_shield_promo_notice' );
 		}
@@ -23,10 +23,10 @@ add_action( 'init', function () {
 } );
 
 function odp_shield_promo_notice() {
-	$aText = array(
+	$aText = [
 		"Take a quick moment to checkout Shield Security - downloaded over 5Million times with a avg 5* satisfied rating.",
 		'Built by the <span style="text-decoration: underline">same people you trusted</span> to help you easily setup CloudFlare Flexible SSL.'
-	);
+	];
 
 	global $pagenow;
 
@@ -38,16 +38,16 @@ function odp_shield_promo_notice() {
 		ucwords( 'Looking for a fresh, powerful security plugin for WordPress?' ),
 		implode( '<br/>', $aText ),
 		add_query_arg(
-			array(
+			[
 				's'    => 'Shield+Security+for+WordPress+by+One+Dollar+Plugin',
 				'tab'  => 'search',
 				'type' => 'term',
 				'flag' => 'odp_cfs_shield_notice'
-			),
+			],
 			network_admin_url( 'plugin-install.php' )
 		),
 		' &rarr; Click here to discover Shield Security for WordPress',
-		add_query_arg( array( 'flag' => 'odp_cfs_shield_notice' ), $pagenow ),
+		add_query_arg( [ 'flag' => 'odp_cfs_shield_notice' ], $pagenow ),
 		'Close This Notice'
 	);
 }
